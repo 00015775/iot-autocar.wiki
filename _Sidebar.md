@@ -1,0 +1,5 @@
+Sidebar
+
+#Main
+
+#Details
