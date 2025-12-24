@@ -1,5 +1,5 @@
 Sidebar
 
-#Main
+#[Main]
 
 #Details
