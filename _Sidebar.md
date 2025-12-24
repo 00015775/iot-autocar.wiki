@@ -1,6 +1,7 @@
 # Navigation
 
 * [[Home]]
+* [[Details]]
 
 ## Getting Started
 * [[Installation]]
