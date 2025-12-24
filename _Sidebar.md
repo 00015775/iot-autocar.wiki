@@ -1,5 +1,5 @@
 Sidebar
 
-#[Main]
+* [[Home]]
 
-#Details
+* [[Details]]
